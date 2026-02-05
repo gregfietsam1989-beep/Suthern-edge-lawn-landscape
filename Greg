@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Southern Edge Lawn & Landscape | McDonough • Jackson • Locust Grove • Covington</title>
+  <meta name="description" content="Southern Edge Lawn & Landscape provides lawn maintenance, mulch, pine straw, pressure washing, shrubs and flower bed services in McDonough, Jackson, Locust Grove, and Covington, GA. Get a fast quote today." />
+  <style>
+    :root{
+      --bg:#0b1220;
+      --card:#111a2e;
+      --text:#eaf0ff;
+      --muted:#b8c2dd;
+      --accent:#34d399;
+      --accent2:#60a5fa;
+      --border:rgba(255,255,255,.12);
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      background: radial-gradient(1200px 800px at 20% 0%, rgba(96,165,250,.25), transparent 60%),
+                  radial-gradient(900px 700px at 90% 10%, rgba(52,211,153,.22), transparent 55%),
+                  var(--bg);
+      color:var(--text);
+      line-height:1.5;
+    }
+    a{color:inherit}
+    .container{max-width:1050px;margin:0 auto;padding:24px}
+    header{
+      position:sticky; top:0;
+      backdrop-filter: blur(10px);
+      background: rgba(11,18,32,.6);
+      border-bottom: 1px solid var(--border);
+      z-index:10;
+    }
+    .nav{
+      display:flex; align-items:center; justify-content:space-between;
+      gap:16px; padding:14px 24px; max-width:1050px; margin:0 auto;
+    }
+    .brand{display:flex; flex-direction:column; gap:2px}
+    .brand strong{letter-spacing:.2px}
+    .brand span{font-size:12px;color:var(--muted)}
+    .links{display:flex; gap:14px; flex-wrap:wrap}
+    .links a{font-size:14px; text-decoration:none; color:var(--muted)}
+    .links a:hover{color:var(--text)}
+    .btn{
+      display:inline-block; text-decoration:none;
+      padding:10px 14px; border-radius:12px;
+      border:1px solid var(--border);
+      background: rgba(255,255,255,.06);
+      color:var(--text);
+      cursor:pointer;
+    }
+    .btn.primary{
+      border:none;
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      color:#06101f;
+      font-weight:800;
+    }
+    .hero{
+      padding:42px 0 10px;
+      display:grid;
+      grid-template-columns: 1.15fr .85fr;
+      gap:22px;
+      align-items:stretch;
+    }
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr}
+      .links{display:none}
+    }
+    .card{
+      background: rgba(17,26,46,.82);
+      border:1px solid var(--border);
+      border-radius:18px;
+      padding:22px;
+      box-shadow: 0 10px 30px rgba(0,0,0,.25);
+    }
+    h1{margin:0 0 10px;font-size:38px;line-height:1.1}
+    .sub{color:var(--muted); font-size:16px; margin:0 0 16px}
+    .badges{display:flex; gap:10px; flex-wrap:wrap; margin:14px 0 18px}
+    .badge{
+      font-size:12px; color:var(--muted);
+      border:1px solid var(--border);
+      padding:7px 10px; border-radius:999px;
+      background: rgba(255,255,255,.04);
+    }
+    .ctaRow{display:flex; gap:10px; flex-wrap:wrap; margin-top:12px}
+    .grid{
+      display:grid; gap:16px;
+      grid-template-columns: repeat(3, 1fr);
+      margin:18px 0 0;
+    }
+    @media (max-width:900px){ .grid{grid-template-columns:1fr} }
+    h2{margin:0 0 10px; font-size:22px}
+    .service{padding:18px}
+    .service p{margin:6px 0 0; color:var(--muted); font-size:14px}
+    .list{margin:10px 0 0; padding-left:18px; color:var(--muted)}
+    .split{
+      display:grid; gap:16px;
+      grid-template-columns: 1fr 1fr;
+      margin-top:16px;
+    }
+    @media (max-width:900px){ .split{grid-template-columns:1fr} }
+    .small{font-size:13px; color:var(--muted)}
+    footer{padding:22px 0 40px; color:var(--muted); font-size:13px}
+    .divider{height:1px;background:var(--border);margin:22px 0}
+    input, textarea, select{
+      width:100%;
+      padding:10px 12px;
+      border-radius:12px;
+      border:1px solid var(--border);
+      background: rgba(255,255,255,.04);
+      color:var(--text);
+      outline:none;
+    }
+    textarea{min-height:110px; resize:vertical}
+    label{display:block; margin:10px 0 6px; font-size:13px; color:var(--muted)}
+    .formRow{display:grid; grid-template-columns:1fr 1fr; gap:12px}
+    @media (max-width:600px){ .formRow{grid-template-columns:1fr} }
+    .notice{font-size:12px;color:var(--muted);margin-top:10px}
+  </style>
+</head>
+
+<body>
+<header>
+  <div class="nav">
+    <div class="brand">
+      <strong>Southern Edge Lawn &amp; Landscape</strong>
+      <span>Serving McDonough • Jackson • Locust Grove • Covington, GA</span>
+    </div>
+    <nav class="links">
+      <a href="#services">Services</a>
+      <a href="#areas">Service Area</a>
+      <a href="#quote">Get a Quote</a>
+      <a href="#about">Contact</a>
+    </nav>
+    <a class="btn primary" href="#quote">Request a Quote</a>
+  </div>
+</header>
+
+<main class="container">
+  <section class="hero">
+    <div class="card">
+      <h1>Lawn care and curb appeal — done right.</h1>
+      <p class="sub">
+        Southern Edge Lawn &amp; Landscape provides <strong>lawn maintenance</strong>, <strong>mulch</strong>, <strong>pine straw</strong>,
+        <strong>pressure washing</strong>, <strong>shrubs</strong>, and <strong>flower bed</strong> services for homes and businesses.
+        Quick quotes and dependable service in <strong>McDonough, Jackson, Locust Grove, and Covington</strong>.
+      </p>
+
+      <div class="badges">
+        <div class="badge">Same-week estimates</div>
+        <div class="badge">Weekly / biweekly maintenance</div>
+        <div class="badge">Residential + Commercial</div>
+      </div>
+
+      <div class="ctaRow">
+        <a class="btn primary" href="#quote">Get a Free Quote</a>
+        <a class="btn" href="tel:+17068812136">Call: (706) 881-2136</a>
+        <a class="btn" href="sms:+17068812136?&body=Hi%20Southern%20Edge!%20I%27d%20like%20a%20quote.%20My%20address%20is%20____.%20Service%20needed%3A%20____.%20">Text Us</a>
+        <a class="btn" href="mailto:southernedge@gmail.com">Email Us</a>
+      </div>
+
+      <p class="notice">Pro tip: People love before/after photos. Add 6 photos and you’ll win more jobs.</p>
+    </div>
+
+    <div class="card">
+      <h2>Services</h2>
+      <ul class="list">
+        <li><strong>Lawncare maintenance</strong> (mow, edge, blow)</li>
+        <li><strong>Mulch</strong> installs</li>
+        <li><strong>Pine straw</strong> installs</li>
+        <li><strong>Pressure washing</strong> (driveways, sidewalks, patios)</li>
+        <li><strong>Shrubs</strong> trimming &amp; shaping</li>
+        <li><strong>Flower beds</strong> (weeding, refresh, cleanup)</li>
+      </ul>
+      <div class="divider"></div>
+      <div class="small">
+        <strong>Service days:</strong> Mon–Sat<br/>
+        <strong>Serving:</strong> McDonough, Jackson, Locust Grove, Covington
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="grid">
+    <div class="card service">
+      <h2>Lawncare Maintenance</h2>
+      <p>Weekly or biweekly mowing, edging, and blowing to keep your property looking crisp.</p>
+    </div>
+    <div class="card service">
+      <h2>Mulch &amp; Pine Straw</h2>
+      <p>Freshen up flower beds, boost curb appeal, and keep beds clean and defined.</p>
+    </div>
+    <div class="card service">
+      <h2>Pressure Washing</h2>
+      <p>Brighten driveways, sidewalks, patios, and more by removing grime and buildup.</p>
+    </div>
+  </section>
+
+  <section class="grid">
+    <div class="card service">
+      <h2>Shrubs</h2>
+      <p>Trim and shape shrubs so they stay neat, healthy, and evenly maintained.</p>
+    </div>
+    <div class="card service">
+      <h2>Flower Beds</h2>
+      <p>Weeding, bed cleanup, and refresh work to make landscaping look sharp.</p>
+    </div>
+    <div class="card service">
+      <h2>Seasonal Cleanup</h2>
+      <p>Leaf cleanup and general yard cleanup available — ask when requesting a quote.</p>
+    </div>
+  </section>
+
+  <section id="areas" class="split">
+    <div class="card">
+      <h2>Service Area</h2>
+      <p class="sub">Proudly serving:</p>
+      <ul class="list">
+        <li><strong>McDonough</strong></li>
+        <li><strong>Jackson</strong></li>
+        <li><strong>Locust Grove</strong></li>
+        <li><strong>Covington</strong></li>
+      </ul>
+      <p class="small">If you’re nearby and not listed, request a quote and we’ll confirm.</p>
+    </div>
+
+    <div id="quote" class="card">
+      <h2>Request a Free Quote</h2>
+      <p class="small">This form opens an email draft to us (free + simple).</p>
+
+      <form onsubmit="return openEmailDraft(event)">
+        <div class="formRow">
+          <div>
+            <label for="name">Name</label>
+            <input id="name" name="name" required placeholder="Your name" />
+          </div>
+          <div>
+            <label for="phone">Phone</label>
+            <input id="phone" name="phone" required placeholder="(706) 555-1234" />
+          </div>
+        </div>
+
+        <label for="address">Service Address</label>
+        <input id="address" name="address" required placeholder="Street, City" />
+
+        <label for="service">Service Needed</label>
+        <select id="service" name="service" required>
+          <option value="">Select one…</option>
+          <option>Lawncare maintenance</option>
+          <option>Mulch</option>
+          <option>Pine straw</option>
+          <option>Pressure washing</option>
+          <option>Shrubs</option>
+          <option>Flower beds</option>
+          <option>Seasonal cleanup</option>
+          <option>Commercial service</option>
+        </select>
+
+        <label for="details">Details</label>
+        <textarea id="details" name="details" placeholder="Yard size, frequency, timeframe, special notes, photos link, etc."></textarea>
+
+        <div class="ctaRow" style="margin-top:14px;">
+          <button class="btn primary" type="submit">Email Quote Request</button>
+          <a class="btn" href="sms:+17068812136?&body=Hi%20Southern%20Edge!%20I%27d%20like%20a%20quote.%20My%20address%20is%20____.%20Service%20needed%3A%20____.%20">Text Photos</a>
+          <a class="btn" href="tel:+17068812136">Call Now</a>
+        </div>
+
+        <p class="notice">For the fastest quote, text a couple photos + your address.</p>
+      </form>
+    </div>
+  </section>
+
+  <section id="about" class="split">
+    <div class="card">
+      <h2>Why Southern Edge</h2>
+      <p class="sub">
+        We keep it simple: show up, do clean work, and communicate clearly.
+        From routine maintenance to a fresh bed install or pressure wash, we’ll make your property look its best.
+      </p>
+      <ul class="list">
+        <li>Dependable scheduling</li>
+        <li>Detail-focused edges and beds</li>
+        <li>Friendly, professional service</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Contact</h2>
+      <p class="small"><strong>Phone:</strong> <a href="tel:+17068812136">(706) 881-2136</a></p>
+      <p class="small"><strong>Text:</strong> <a href="sms:+17068812136">Send a text</a></p>
+      <p class="small"><strong>Email:</strong> <a href="mailto:southernedge@gmail.com">southernedge@gmail.com</a></p>
+      <p class="small"><strong>Serving:</strong> McDonough, Jackson, Locust Grove, Covington</p>
+      <div class="divider"></div>
+      <p class="small">
+        Next step to get more calls from Google: create your Google Business Profile and add photos + collect reviews.
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    <div class="divider"></div>
+    © <span id="year"></span> Southern Edge Lawn &amp; Landscape • McDonough, GA
+  </footer>
+</main>
+
+<script>
+  const BUSINESS_EMAIL = "southernedge@gmail.com";
+  document.getElementById("year").textContent = new Date().getFullYear();
+
+  function openEmailDraft(e){
+    e.preventDefault();
+
+    const name = document.getElementById("name").value.trim();
+    const phone = document.getElementById("phone").value.trim();
+    const address = document.getElementById("address").value.trim();
+    const service = document.getElementById("service").value.trim();
+    const details = document.getElementById("details").value.trim();
+
+    const subject = encodeURIComponent(`Quote request: ${service} (${name})`);
+    const body = encodeURIComponent(
+`Name: ${name}
+Phone: ${phone}
+Address: ${address}
+Service: ${service}
+
+Details:
+${details}
+
+Service Areas: McDonough, Jackson, Locust Grove, Covington`
+    );
+
+    window.location.href = `mailto:${BUSINESS_EMAIL}?subject=${subject}&body=${body}`;
+    return false;
+  }
+</script>
+</body>
+</html>
